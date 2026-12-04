@@ -1,0 +1,60 @@
+{
+  "updated": "2026-11-28",
+  "note": "Capability areas are presented as developing engineering fields. No proficiency percentages are used.",
+  "skills": [
+    {
+      "id": "embedded-systems",
+      "number": "01",
+      "title": "Embedded Systems",
+      "mediaLabel": "Embedded / Hardware",
+      "image": "assets/images/general/embedded-robotic-arm.webp",
+      "description": "Exploring the relationship between software and physical systems through low-level programming, hardware interaction, electronics and microcontroller-based development.",
+      "focus": ["Microcontroller programming", "Hardware interfaces", "Electronics fundamentals", "Low-level debugging"]
+    },
+    {
+      "id": "cybersecurity",
+      "number": "02",
+      "title": "Cybersecurity",
+      "mediaLabel": "Network / Defense",
+      "image": "assets/images/general/cyber-network-switch.webp",
+      "description": "Understanding system security, network behavior, threat detection, infrastructure protection and defensive security practices.",
+      "focus": ["Network behavior", "Threat analysis", "Defensive security", "Linux environments"]
+    },
+    {
+      "id": "software-engineering",
+      "number": "03",
+      "title": "Software Engineering",
+      "mediaLabel": "Systems / Code",
+      "image": "assets/images/general/software-digital-systems.webp",
+      "description": "Designing and developing software applications, system architectures, web platforms and tools that solve practical problems.",
+      "focus": ["Systems architecture", "Web platforms", "Relational databases", "Practical tooling"]
+    },
+    {
+      "id": "robotics-drones",
+      "number": "04",
+      "title": "Robotics & Drones",
+      "mediaLabel": "Control / Sensing",
+      "image": "assets/images/general/robotics-drone.webp",
+      "description": "Exploring intelligent robotic systems through embedded control, sensing, communication and autonomous system concepts.",
+      "focus": ["Embedded control", "Sensor integration", "Wireless communication", "Autonomous systems research"]
+    },
+    {
+      "id": "artificial-intelligence",
+      "number": "05",
+      "title": "Artificial Intelligence",
+      "mediaLabel": "Vision / Inference",
+      "image": "assets/images/general/ai-digital-human.webp",
+      "description": "Experimenting with computer vision, object detection, natural language processing and AI-assisted applications.",
+      "focus": ["Computer vision", "Object detection", "Natural language processing", "Local AI integration"]
+    },
+    {
+      "id": "systems-infrastructure",
+      "number": "06",
+      "title": "Systems & Infrastructure",
+      "mediaLabel": "Network / Infrastructure",
+      "image": "assets/images/general/systems-ethernet.webp",
+      "description": "Working with computer systems, networking, hardware troubleshooting, Linux environments and infrastructure configuration.",
+      "focus": ["Linux administration", "TCP/IP networking", "Hardware troubleshooting", "Server configuration"]
+    }
+  ]
+}

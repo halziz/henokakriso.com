@@ -1,0 +1,36 @@
+.img-label {
+  left: 14px;
+  bottom: 14px;
+  padding: 0;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  color: rgba(245, 245, 242, 0.78);
+  text-shadow: 0 1px 14px rgba(0, 0, 0, 0.9), 0 0 2px rgba(0, 0, 0, 0.8);
+}
+
+.pp-status {
+  padding: 0;
+  border: 0;
+}
+
+.closing-ecosystem {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-bottom: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.06em;
+  color: rgba(245, 245, 242, 0.58);
+}
+
+.closing-ecosystem a {
+  color: rgba(245, 245, 242, 0.58);
+  transition: color 0.3s ease;
+}
+
+.closing-ecosystem a:hover,
+.closing-ecosystem a:focus-visible {
+  color: var(--paper);
+}

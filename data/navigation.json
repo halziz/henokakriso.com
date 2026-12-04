@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-03",
+  "sections": [
+    {
+      "id": "hero",
+      "label": "Cover"
+    },
+    {
+      "id": "about",
+      "label": "The Person"
+    },
+    {
+      "id": "why-sergio",
+      "label": "Why Sergio"
+    },
+    {
+      "id": "projects",
+      "label": "Selected Work"
+    },
+    {
+      "id": "experience",
+      "label": "Experience"
+    },
+    {
+      "id": "creative",
+      "label": "Creative Archive"
+    },
+    {
+      "id": "quotation",
+      "label": "Quotation"
+    },
+    {
+      "id": "identity",
+      "label": "Identity Card"
+    },
+    {
+      "id": "ecosystem",
+      "label": "The Ecosystem"
+    },
+    {
+      "id": "contact",
+      "label": "Contact"
+    }
+  ],
+  "ecosystem": [
+    {
+      "label": "Blogs",
+      "url": "https://blogs.henokakriso.com/",
+      "description": "Thoughts, opinions, articles and personal writing."
+    },
+    {
+      "label": "Research",
+      "url": "https://research.henokakriso.com/",
+      "description": "Research, technical investigations and publications."
+    },
+    {
+      "label": "Products",
+      "url": "https://products.henokakriso.com/",
+      "description": "Packaged software for Windows and Android."
+    }
+  ]
+}

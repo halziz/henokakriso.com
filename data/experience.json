@@ -1,0 +1,29 @@
+{
+  "updated": "2026-11-28",
+  "experience": [
+    {
+      "role": "Founder & CEO",
+      "organization": "Halziz | Technology Systems & Engineering",
+      "period": "Ongoing",
+      "description": "Leading the vision and engineering direction of Halziz, an Ethiopian technology and engineering initiative focused on software systems, embedded technologies, cybersecurity, intelligent systems and robotics. Responsible for product direction, engineering research, technical planning and the development of long-term company capabilities."
+    },
+    {
+      "role": "ICT Teacher",
+      "organization": "Hidasie Academy",
+      "period": "October 2025 to October 2026",
+      "description": "Delivered elementary ICT instruction, translating technical concepts into structured and accessible lessons. Designed practical laboratory exercises, introductory coding activities and interactive learning sessions to strengthen students' digital literacy and technical understanding."
+    },
+    {
+      "role": "Freelance Web & Mobile Developer",
+      "organization": "Remote / Freelance",
+      "period": "2021 to Present",
+      "description": "Designed, developed and maintained responsive web platforms using HTML, CSS, PHP and MySQL alongside Android application development. Supported clients with website architecture, digital strategy, search engine optimization and social media management. Produced visual promotional materials and technical publications for digital communication and brand development."
+    },
+    {
+      "role": "Hardware & Networking Intern",
+      "organization": "Major General Mulugeta Buli Polytechnic Defense College",
+      "period": "June 2023 to September 2023",
+      "description": "Gained practical experience in military server hardware and networking environments. Assisted with computer system maintenance, hardware troubleshooting, network configuration and infrastructure setup."
+    }
+  ]
+}

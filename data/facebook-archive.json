@@ -1,0 +1,69 @@
+{
+  "updated": "2026-11-30",
+  "note": "Public Facebook archive. No publication dates are displayed because the screenshots do not provide a complete, verified date. Original screenshots retain their visible comment metadata.",
+  "items": [
+    {
+      "src": "assets/images/history/facebook-archive/facebook-thought-001.png",
+      "category": "THOUGHT",
+      "label": "Thought post",
+      "alt": "Screenshot of a Facebook text post from the personal archive",
+      "description": "Public Facebook post screenshot. The original screenshot content and visible comment metadata are preserved."
+    },
+    {
+      "src": "assets/images/history/facebook-archive/facebook-article-001.png",
+      "category": "TECHNOLOGY",
+      "label": "Technology post",
+      "alt": "Screenshot of a Facebook technology post from the personal archive",
+      "description": "Public Facebook technology post screenshot. The original screenshot content and visible comment metadata are preserved."
+    },
+    {
+      "src": "assets/images/history/facebook-archive/facebook-article-002.png",
+      "category": "TECHNOLOGY",
+      "label": "Technology post",
+      "alt": "Screenshot of a Facebook artificial intelligence post from the personal archive",
+      "description": "Public Facebook technology post screenshot. The original screenshot content and visible comment metadata are preserved."
+    },
+    {
+      "src": "assets/images/history/facebook-archive/facebook-article-003.png",
+      "category": "TECHNOLOGY",
+      "label": "Technology post",
+      "alt": "Screenshot of a Facebook technology video post from the personal archive",
+      "description": "Public Facebook technology post screenshot. The original screenshot content and visible comment metadata are preserved."
+    },
+    {
+      "src": "assets/images/history/facebook-archive/facebook-article-004.png",
+      "category": "TECHNOLOGY",
+      "label": "Technology post",
+      "alt": "Screenshot of a Facebook post about drone technology from the personal archive",
+      "description": "Public Facebook technology post screenshot. The original screenshot content and visible comment metadata are preserved."
+    },
+    {
+      "src": "assets/images/history/facebook-archive/facebook-interest-001.png",
+      "category": "INTEREST",
+      "label": "Interest post",
+      "alt": "Screenshot of a Facebook sports and culture post from the personal archive",
+      "description": "Public Facebook interest post screenshot. The original screenshot content and visible comment metadata are preserved."
+    },
+    {
+      "src": "assets/images/history/facebook-archive/facebook-interest-002.png",
+      "category": "INTEREST",
+      "label": "Interest post",
+      "alt": "Screenshot of a Facebook post about technology and business from the personal archive",
+      "description": "Public Facebook interest post screenshot. The original screenshot content and visible comment metadata are preserved."
+    },
+    {
+      "src": "assets/images/history/facebook-archive/facebook-interest-003.png",
+      "category": "CULTURE",
+      "label": "Culture post",
+      "alt": "Screenshot of a Facebook culture and entertainment post from the personal archive",
+      "description": "Public Facebook culture post screenshot. The original screenshot content and visible comment metadata are preserved."
+    },
+    {
+      "src": "assets/images/history/facebook-archive/facebook-interest-004.png",
+      "category": "CULTURE",
+      "label": "Culture post",
+      "alt": "Screenshot of a Facebook post about a generation and culture from the personal archive",
+      "description": "Public Facebook culture post screenshot. The original screenshot content and visible comment metadata are preserved."
+    }
+  ]
+}

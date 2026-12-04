@@ -1,0 +1,114 @@
+{
+  "updated": "2026-11-28",
+  "note": "Public project metadata. Status labels reflect the current published state. Source links are null until a verified public repository exists.",
+  "projects": [
+    {
+      "id": "edunex",
+      "number": "01",
+      "name": "Edunex",
+      "category": "Education Technology & AI",
+      "status": "Built Project",
+      "headline": "Education without limits.",
+      "summary": "Edunex is a student and AI education platform designed to make digital learning more accessible.",
+      "direction": "The project combines educational software with AI-assisted learning features and local deployment concepts, including document-based question answering and support for school computer laboratories.",
+      "focus": [
+        "Student learning platform",
+        "Educational content management",
+        "AI-assisted educational support",
+        "Document-based question answering",
+        "Local deployment architecture",
+        "Database-driven functionality"
+      ],
+      "technologies": [
+        "C",
+        "PHP",
+        "HTML",
+        "CSS",
+        "MySQL",
+        "Ollama"
+      ],
+      "url": "projects/edunex.html",
+      "source": null,
+      "visual": "learning-interface"
+    },
+    {
+      "id": "ozayn",
+      "number": "02",
+      "name": "Ozayn",
+      "category": "Intelligent Systems & Digital Twin AI",
+      "status": "Active Development",
+      "headline": "A digital representation of intelligence.",
+      "summary": "Ozayn is an intelligent system initiative exploring digital representation, system interaction, automation and multimodal AI capabilities.",
+      "direction": "Its architecture focuses on a cross-platform C/C++ execution runtime with additional intelligence capabilities involving computer vision, object classification, natural language processing and voice or gesture-based interaction.",
+      "focus": [
+        "C and C++ system architecture",
+        "Cross-platform execution",
+        "Computer vision",
+        "YOLO classification",
+        "Natural language processing",
+        "Voice and gesture interaction",
+        "Encrypted local storage",
+        "Intelligent automation"
+      ],
+      "technologies": [
+        "C",
+        "C++",
+        "OpenCV",
+        "YOLO",
+        "NLP"
+      ],
+      "url": "projects/ozayn.html",
+      "source": null,
+      "visual": "runtime-architecture"
+    },
+    {
+      "id": "kidane",
+      "number": "03",
+      "name": "Kidane",
+      "category": "Robotics & Intelligent Drone Systems",
+      "status": "Research & Development",
+      "headline": "Small machines. Big possibilities.",
+      "summary": "Kidane is an engineering initiative exploring compact intelligent drone systems and robotics.",
+      "direction": "Its direction includes embedded control, sensor integration, wireless communication, flight systems and autonomous robotics research.",
+      "focus": [
+        "Embedded programming",
+        "Microcontroller architecture",
+        "Sensor integration",
+        "Wireless communication",
+        "Flight-control concepts",
+        "Robotics",
+        "Autonomous navigation research"
+      ],
+      "technologies": [
+        "Embedded C",
+        "Sensors",
+        "Wireless Communication"
+      ],
+      "url": "projects/kidane.html",
+      "source": null,
+      "visual": "drone-systems"
+    },
+    {
+      "id": "bilen",
+      "number": "04",
+      "name": "Bilen",
+      "category": "Cybersecurity & Threat Detection",
+      "status": "Research & Development",
+      "headline": "See the threats before they escalate.",
+      "summary": "Bilen is a cybersecurity and threat detection initiative focused on understanding suspicious system and network activity, identifying potential threats and developing defensive monitoring capabilities.",
+      "direction": "The long-term direction includes security monitoring, threat analysis, infrastructure visibility and SIM-related fraud detection research.",
+      "focus": [
+        "Network monitoring",
+        "Suspicious activity analysis",
+        "Threat detection",
+        "Security event visibility",
+        "Infrastructure protection",
+        "Defensive security research"
+      ],
+      "technologies": [],
+      "url": "projects/bilen.html",
+      "source": null,
+      "visual": "network-monitor"
+    }
+  ]
+}

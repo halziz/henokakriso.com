@@ -1,0 +1,36 @@
+{
+  "updated": "2026-12-04",
+  "note": "Verified public profiles only. Facebook and YouTube are intentionally excluded.",
+  "profiles": [
+    {
+      "id": "telegram",
+      "label": "Telegram",
+      "url": "https://t.me/enochsergio",
+      "verified": true
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "url": "https://x.com/henokakriso",
+      "verified": true
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@henokakriso",
+      "verified": true
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/henokakriso",
+      "verified": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/henokakriso/",
+      "verified": true
+    }
+  ]
+}

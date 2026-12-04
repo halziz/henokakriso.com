@@ -1,0 +1,71 @@
+{
+  "updated": "2026-11-28",
+  "note": "No field notes have been published yet. Planned topics are listed transparently and are not presented as published articles.",
+  "published": [],
+  "planned": [
+    {
+      "id": "embedded-c",
+      "number": "01",
+      "title": "Learning Embedded C Through Practical Projects",
+      "category": "Embedded Systems",
+      "summary": "Intended field notes on building foundational embedded C skills through hands-on microcontroller work.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "microcontrollers",
+      "number": "02",
+      "title": "Understanding Microcontrollers and Their Peripherals",
+      "category": "Embedded Systems",
+      "summary": "A planned technical note on microcontroller architecture, peripherals and hardware interfaces.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "offline-ai",
+      "number": "03",
+      "title": "Building an Offline AI Learning Environment",
+      "category": "Artificial Intelligence",
+      "summary": "A planned exploration of local AI deployment for learning environments with limited connectivity.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "campus-vision",
+      "number": "04",
+      "title": "Exploring Computer Vision for Campus Security",
+      "category": "Artificial Intelligence",
+      "summary": "Planned research notes on computer vision concepts applied to campus safety and monitoring.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "threat-detection",
+      "number": "05",
+      "title": "Understanding Network Threat Detection",
+      "category": "Cybersecurity",
+      "summary": "A planned study of network behavior, defensive visibility and threat detection fundamentals.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "intelligent-drones",
+      "number": "06",
+      "title": "The Engineering Foundations of Intelligent Drones",
+      "category": "Robotics",
+      "summary": "Planned notes on embedded control, sensing and the engineering layers behind drone systems.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "company-ethiopia",
+      "number": "07",
+      "title": "Building a Technology Company in Ethiopia",
+      "category": "Digital Ethiopia",
+      "summary": "A planned reflection on building engineering capability and technology products in Ethiopia.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "cross-platform-cpp",
+      "number": "08",
+      "title": "Lessons from Developing Cross-Platform C/C++ Systems",
+      "category": "Software Engineering",
+      "summary": "Planned engineering notes on cross-platform runtime architecture and systems development.",
+      "status": "PLANNED"
+    }
+  ]
+}

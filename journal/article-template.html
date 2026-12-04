@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Article Template, Not Published | SERGIO</title>
+<meta name="description" content="Structural template for future field notes on henokakriso.com. This is not a published article.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Henok Arega Akriso">
+<meta name="theme-color" content="#F5F5F2">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/favicon-192.png">
+<link rel="apple-touch-icon" href="../assets/icons/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+(function () {
+  var h = document.documentElement;
+  h.classList.remove('no-js');
+  h.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { h.classList.add('reduced-motion'); }
+})();
+</script>
+</head>
+<body class="page-journal">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+<header class="nav is-scrolled" id="siteNav">
+  <div class="nav-inner container">
+    <a class="nav-logo" href="../index.html" aria-label="SERGIO, back to homepage">
+      <span class="nav-logo-mark" aria-hidden="true">S</span>
+      <span class="nav-logo-word">SERGIO</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="../index.html#hero">Home</a>
+      <a class="nav-link" href="../index.html#about">About</a>
+      <a class="nav-link" href="../index.html#projects">Projects</a>
+      <a class="nav-link" href="../index.html#experience">Experience</a>
+      <a class="nav-link nav-link--accent" href="../index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-social" data-social-links data-social-context="nav" aria-label="Social profiles"></div>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu-inner container">
+    <div class="mobile-menu-head">
+      <span class="label">SERGIO / MENU</span>
+      <button class="mobile-menu-close" id="menuClose" type="button" aria-label="Close menu">CLOSE</button>
+    </div>
+    <nav class="mobile-menu-links" aria-label="Mobile">
+      <a href="../index.html#hero"><span>01</span>Home</a>
+      <a href="../index.html#about"><span>02</span>About</a>
+      <a href="../index.html#projects"><span>03</span>Projects</a>
+      <a href="../index.html#experience"><span>04</span>Experience</a>
+      <a href="../index.html#contact"><span>05</span>Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <div class="mobile-menu-social" data-social-links data-social-context="mobile" aria-label="Social profiles"></div>
+      <span class="label">#DIGITALETHIOPIA2030</span>
+    </div>
+  </div>
+</div>
+
+<main id="main" class="article-main">
+  <header class="article-hero">
+    <div class="container">
+      <div class="article-kicker">
+        <a class="pp-back" href="index.html">← Field notes</a>
+        <span class="label">STRUCTURAL TEMPLATE / NOT PUBLISHED</span>
+      </div>
+      <span class="label">ARTICLE TITLE / CATEGORY</span>
+      <h1 class="article-title">A future field note goes here.</h1>
+      <p class="article-deck">A short deck would summarize the problem, the experiment and the useful conclusion without overstating the result.</p>
+      <div class="article-meta">
+        <span>CATEGORY / EMBEDDED SYSTEMS</span>
+        <span>DATE / YYYY-MM-DD</span>
+        <span>READING TIME / N/A</span>
+        <span>STATUS / DRAFT TEMPLATE</span>
+      </div>
+    </div>
+  </header>
+
+  <article class="article-body container">
+    <div class="template-banner" role="note">
+      <span class="red-dot" aria-hidden="true"></span>
+      TEMPLATE ONLY. THIS PAGE IS NOT A PUBLISHED ARTICLE AND IS NOT LINKED FROM THE JOURNAL INDEX.
+    </div>
+
+    <div class="article-toc">
+      <span class="label">ON THIS PAGE</span>
+      <ol>
+        <li><a href="#context">01 / Context</a></li>
+        <li><a href="#approach">02 / Approach</a></li>
+        <li><a href="#findings">03 / Findings</a></li>
+        <li><a href="#references">04 / References</a></li>
+      </ol>
+    </div>
+
+    <p>This file defines the structure for a future field note. Replace this paragraph with a direct opening that states the problem, why it matters and what was actually tested.</p>
+
+    <h2 id="context">Context</h2>
+    <p>Describe the environment, constraints and prior knowledge. Distinguish between what was read, what was built and what was observed. Avoid implying completion where only an experiment exists.</p>
+
+    <h2 id="approach">Approach</h2>
+    <p>Explain the method with enough detail that another engineer could reproduce the work. State the tools, versions and boundaries of the test.</p>
+    <ul>
+      <li>Hardware or software environment</li>
+      <li>Steps taken and assumptions made</li>
+      <li>What was intentionally out of scope</li>
+    </ul>
+
+    <h3>Code or configuration</h3>
+    <p>Include a code block or a link to a verified public repository only when one exists. Do not invent a source link.</p>
+
+    <h2 id="findings">Findings</h2>
+    <p>Report what happened, including failure modes. Use measurements only when they were genuinely recorded. A qualitative observation is acceptable; a fabricated metric is not.</p>
+
+    <div class="pp-notes">
+      <p class="pp-note">NOTE / This template deliberately contains no fake results, usage numbers, dates or external claims.</p>
+    </div>
+
+    <h2 id="references">References</h2>
+    <p>List primary sources, datasheets or documentation used. Add verification notes for anything that could change over time.</p>
+
+    <footer class="article-footer">
+      <a class="arrow-link" href="index.html">← BACK TO FIELD NOTES</a>
+      <span class="label">TEMPLATE / NOT INDEXED</span>
+    </footer>
+  </article>
+</main>
+
+<footer class="closing">
+  <div class="container closing-simple">
+    <a class="closing-brand" href="#main" aria-label="SERGIO, back to top">SERGIO</a>
+    <p class="closing-statement">Still learning.<br>Still building.<br><em>Always engineering.</em></p>
+  </div>
+</footer>
+
+<script src="../assets/js/script.js" defer></script>
+</body>
+</html>

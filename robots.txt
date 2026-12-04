@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /journal/
+
+Sitemap: https://henokakriso.com/sitemap.xml

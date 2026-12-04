@@ -1,0 +1,12 @@
+{
+  "updated": "2026-11-30",
+  "note": "Original supplied business card artwork. The card files are used directly for viewing, downloading and sharing.",
+  "front": "assets/images/business-card/business-card-front.png",
+  "back": "assets/images/business-card/business-card-back.png",
+  "frontAlt": "Front of the SERGIO business card with portrait, name, role and verified profile links",
+  "backAlt": "Back of the SERGIO business card with printed identity and engineering details",
+  "downloadFront": "SERGIO-Business-Card-Front.png",
+  "downloadBack": "SERGIO-Business-Card-Back.png",
+  "shareTitle": "SERGIO / Henok Arega Akriso",
+  "shareText": "Business card for Henok Arega Akriso, also known as SERGIO."
+}
