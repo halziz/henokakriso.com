@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Verified public profiles only. Facebook and YouTube are intentionally excluded.",
   "profiles": [
     {
@@ -30,6 +30,12 @@
       "id": "linkedin",
       "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/henokakriso/",
+      "verified": true
+    },
+    {
+      "id": "orcid",
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0001-4308-8140",
       "verified": true
     }
   ]

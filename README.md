@@ -63,7 +63,7 @@ The main homepage links to all three in the footer. Project pages link back thro
 - The public email address is not added to page text or structured data. Contact is routed through verified public profiles. The original business-card artwork still shows the contact details printed in the supplied design.
 - The business card images are original user-supplied artwork. The back image contains contact information and should be reviewed before publication.
 - The Facebook archive images were supplied by the site owner and are published as neutral history records. Captions avoid dates that could not be verified.
-- Social links are limited to the seven profiles in `data/social-links.json`. Facebook and YouTube remain `COMING SOON` until URLs are confirmed.
+- Social links are limited to the verified profiles in `data/social-links.json`. Facebook and YouTube remain `COMING SOON` until URLs are confirmed.
 - Missing social profile URLs must remain `null` and must not be rendered as broken links.
 - The contact section is a profile directory, not a message form. The site does not collect, transmit or store messages.
 - The main site is the portfolio. Blogs, Research and Products content belongs on their subdomains.
