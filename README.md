@@ -27,7 +27,6 @@ Plain HTML, CSS, vanilla JavaScript and JSON. No build step, package manager or 
 │   ├── ozayn.html
 │   ├── edunex.html
 │   └── kidane.html
-├── journal/                    Legacy journal folder, no longer linked from the homepage
 ├── assets/
 │   ├── css/
 │   │   ├── home.css
@@ -46,7 +45,7 @@ Plain HTML, CSS, vanilla JavaScript and JSON. No build step, package manager or 
 └── README.md
 ```
 
-`index.html` loads only `assets/css/home.css` and `assets/js/home.js`. Project pages and the legacy journal pages continue to use `assets/css/style.css`, `assets/css/ecosystem.css` and `assets/js/script.js`.
+`index.html` loads only `assets/css/home.css` and `assets/js/home.js`. Project pages continue to use `assets/css/style.css`, `assets/css/ecosystem.css` and `assets/js/script.js`.
 
 ## Related sites
 
@@ -85,28 +84,28 @@ Card metadata lives in `data/business-card.json`. The front and back are real im
 
 ### Images
 
-Keep the existing image paths or update every reference consistently. Preserve meaningful `alt` text, intrinsic `width` and `height`, and `loading="lazy"` for below-the-fold images. Referenced images live under `assets/`; unused root-level source images were removed after the migration was verified.
+Keep the existing image paths or update every reference consistently. Preserve meaningful `alt` text, intrinsic `width` and `height`, and `loading="lazy"` for below-the-fold images. Referenced images live under `assets/`. Some unused root-level source images remain in the working folder pending the privacy and ownership review; do not treat them as deployed assets.
 
 ## Local preview
 
 Open `index.html` directly, or serve the folder so JSON fetching and relative links behave like production:
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8123
 ```
 
-Then visit `http://localhost:8000/`.
+Then visit `http://localhost:8123/`.
 
 ## Deployment
 
-1. Use the existing GitHub Pages repository for `henokakriso.com`.
+1. The active GitHub repository for this working copy is `halziz/henokakriso.com`; GitHub Pages is not enabled there yet.
 2. Confirm `CNAME` contains exactly `henokakriso.com`.
 3. Deploy this folder as the site root.
 4. Verify the homepage, all project pages, data loading, lightbox, social links, business card actions and mobile navigation.
 5. Confirm the three subdomains resolve before relying on their links in production.
 6. Keep HTTPS enabled after the certificate is issued.
 
-Do not claim a subdomain is live until its own DNS and GitHub Pages certificate are verified.
+The live `henokakriso.com` apex currently serves the previous portfolio from `henokakriso/henokakriso.com`. Do not repoint it to this working copy without explicit approval. Do not claim a subdomain is live until its own DNS and GitHub Pages certificate are verified.
 
 ## Asset note
 
